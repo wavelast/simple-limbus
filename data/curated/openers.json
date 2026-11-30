@@ -826,5 +826,15 @@
     "id": "wedge-office-rep-outis",
     "opener": false,
     "note": "D1 gives Assist Defense, Poise and Haste on every use, so turn 1 has nothing special"
+  },
+  {
+    "id": "haute-couture-le-noir-b3f-drying-room-yi-sang",
+    "opener": false,
+    "note": "D gives Preservation and ViolenceForRulesViolated on every use, so turn 1 has nothing special"
+  },
+  {
+    "id": "haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "opener": false,
+    "note": "D gives Stitched, Pulsation and Charge on every use, and its Thread cycles rather than resetting, so turn 1 has nothing special"
   }
 ]

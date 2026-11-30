@@ -954,7 +954,9 @@ function buildPlan({ skills, analysis, passiveAnalysis, passiveLines, condsBySki
   if (every.length) bullet([...every, '.']);
 
   const support = statusKind ? allySupport(skills, statusKind) : null;
-  if (support) {
+  const howBullets = skills.flatMap((s) => howFor?.(s.label) ?? []);
+  const supportExplained = support && support.labels.every((l) => howBullets.some((b) => covers([b], l) && b.some((x) => Array.isArray(x) && (x[0] === 's' || x[0] === 'g') && support.buffs.includes(x[1]))));
+  if (support && !supportExplained) {
     const common = support.buffs.filter((id) => isPlainStatus(id) || GENERIC.has(id)).slice(0, 3);
     const own = support.buffs.find((id) => !isPlainStatus(id) && !GENERIC.has(id));
     const gifts = [

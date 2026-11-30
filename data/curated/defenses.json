@@ -190,5 +190,13 @@
   {
     "id": "wedge-office-rep-outis",
     "note": "[D1] dodges for {poise} and {haste}, and lets her {assist-defense|protect allies} with [D2], an unbreakable counter that heals SP for both and Shields her."
+  },
+  {
+    "id": "haute-couture-le-noir-b3f-drying-room-yi-sang",
+    "note": "[D] blocks with an unbreakable coin, gives {preservation|~} and {violenceforrulesviolated|~}, and a clash win adds to the attacker's {tannery-rule-violation-yi-sang|rule violations}."
+  },
+  {
+    "id": "haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "note": "[D] gives him {pulsation-ally|~} and {stitched|~} (healing when hurt), and allies with Lust skills {charge} Count. Aimed at an ally, it uses [S1.2] on them instead."
   }
 ]

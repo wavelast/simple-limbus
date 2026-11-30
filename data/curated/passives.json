@@ -3013,5 +3013,47 @@
         "text": "All allies' Pierce skills deal 5% more damage."
       }
     ]
+  },
+  {
+    "id": "haute-couture-le-noir-b3f-drying-room-yi-sang",
+    "passives": [
+      {
+        "name": "Reaping Raw Hide: Original Sin Style",
+        "text": "Starts with 6 {ammo-prisoner} and reloads at turn end by spending {preservation}; if short when attacking, pays HP instead (never below 1). Every 10 {preservation} Count spent raises its Potency."
+      },
+      {
+        "name": "Rules of the Tannery",
+        "text": "Each turn, puts a random targeting rule on one enemy. Breaking it inflicts {tannery-rule-violation-yi-sang} and gives him {violenceforrulesviolated} and {preservation}. At 3+ {violenceforrulesviolated}, follows up a base attack with [S3.2]."
+      },
+      {
+        "name": "Expiatory Embossing",
+        "text": "At 3+ {preservation} Potency, base attacks get an unbreakable last coin. Reloading heals HP, with any excess becoming a Shield."
+      },
+      {
+        "name": "The Difference Between a Rule and a Law",
+        "text": "At combat end, the Charge ally with the least {charge} Count gains 1 (2 for Sisyphe identities)."
+      }
+    ]
+  },
+  {
+    "id": "haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "passives": [
+      {
+        "name": "A new Voice… A new, Crimson Voice",
+        "text": "Every 10 {pulsation-ally} Count spent raises its Potency. With {@haute-couture-the-crimson-god-of-le-rouge-sinclair|Crimson God Sinclair} on the field, Sinclair gets {golden-shroud-sinclair}; at 2 {bound-in-crimson}, Sinclair in {noble-dignity} gets {crimson-cradle}."
+      },
+      {
+        "name": "Skein in a Snarl",
+        "text": "HP costs from his skills can't Stagger him or drop him below 1 HP. When the ally with {thread-tether} uses a Lust skill on an enemy, follows up with [S2.2] and gains {bound-in-crimson}."
+      },
+      {
+        "name": "All right, suppose I'll get wheeling then, huh?",
+        "text": "Gains {stitched} each turn, plus {pulsation-ally} Count equal to Lust Resonance (max 7)."
+      },
+      {
+        "name": "Darning",
+        "text": "The lowest-HP ally gains {stitched} each turn."
+      }
+    ]
   }
 ]

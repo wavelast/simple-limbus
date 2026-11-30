@@ -5656,5 +5656,85 @@
         "text": "Strikes back when attacked with unbreakable coins, stronger at low HP. Heals SP for her and the protected ally and gives her a Shield; inflicts {tremor} and gains {poise}."
       }
     ]
+  },
+  {
+    "id": "haute-couture-le-noir-b3f-drying-room-yi-sang",
+    "skills": [
+      {
+        "label": "S1",
+        "name": "Flaying",
+        "text": "Inflicts {tremor} and gains {preservation} Count, spending some for power; stronger at 3+ {preservation} Potency. Losing a clash gives a Shield and more {preservation}."
+      },
+      {
+        "label": "S2",
+        "name": "Splitting",
+        "text": "Spends 3 {ammo-prisoner} to inflict {tanned-prisoner}, plus {tremor}, {blunt-fragility} and {tremor-burst}. Gains and spends {preservation}; stronger at 3+ Potency."
+      },
+      {
+        "label": "S3",
+        "name": "Leather Tumbling in Brain Fat: Original Sin Style",
+        "text": "Spends 6 {ammo-prisoner} to inflict {tanned-prisoner}, hitting up to 3 targets at full ammo. Inflicts {tremor} and triggers {tremor-burst}; spends {preservation} for power, stronger at 3+ Potency.",
+        "how": [
+          "Spending {preservation|~} raises its Potency; at 3+ his attacks get +1 Coin Power and more damage.",
+          "[S2] and [S3] spend {ammo-prisoner|~} to inflict {tanned-prisoner|~} (lower Offense and Defense Level), and [S3] hits up to 3 targets at full ammo. He reloads at turn end with {preservation|~}, or pays HP if he runs short.",
+          "Each turn he puts a random targeting rule on one enemy. Breaking it adds to the enemy's {tannery-rule-violation-yi-sang|rule violations} (more damage taken from him) and gives him {violenceforrulesviolated|~}.",
+          "At 3+ {violenceforrulesviolated|~}, he follows up his attack with [S3.2], an unclashable hit on the enemy with the most {tannery-rule-violation-yi-sang|rule violations}."
+        ]
+      },
+      {
+        "label": "S3.2",
+        "name": "Punishing Burnishing Finishing",
+        "text": "Can't be clashed. One heavy coin inflicts {tremor} and triggers {tremor-burst}; much stronger at 3+ {preservation} Potency and against {tannery-rule-violation-yi-sang}. Spends 3 {violenceforrulesviolated}.",
+        "unlock": "Used on its own after his base attack at 3+ {violenceforrulesviolated}, on the enemy with the most {tannery-rule-violation-yi-sang}."
+      },
+      {
+        "label": "D",
+        "name": "ControllingOversightForControl",
+        "text": "Blocks damage with an unbreakable coin and can clash. Gains {preservation} Count and {violenceforrulesviolated}; a clash win inflicts {tannery-rule-violation-yi-sang}."
+      }
+    ]
+  },
+  {
+    "id": "haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "skills": [
+      {
+        "label": "S1",
+        "name": "Pulsating Thread",
+        "text": "Spends HP to top {pulsation-ally} up to 5 Count, then gains more and inflicts {bleed}. Heals the ally with {thread-tether} 10% HP."
+      },
+      {
+        "label": "S1.2",
+        "name": "Tying Up Loose Ends",
+        "text": "Can't be clashed. Ties {thread-tether} to an ally and cycles his Thread: {ruby-thread-of-desire} gives them {charge} Count, {golden-thread-of-yearning} {attack-power-up} and {damage-up}, {sapphire-thread-of-comfort} heals both.",
+        "unlock": "Used on its own when [D] targets an ally.",
+        "how": "Aim [D] at an ally to tie {thread-tether|his Thread} to them with [S1.2]. Each use gives them something new, in turn: {charge} Count, then Attack Power Up and Damage Up, then healing for both."
+      },
+      {
+        "label": "S2",
+        "name": "Yearning and Desire into a Single Strand",
+        "text": "Gives the ally with {thread-tether} {charge} Count, and Le Rouge or Lust allies {offense-level-up}. Gains and spends {pulsation-ally}; inflicts {bleed} Count."
+      },
+      {
+        "label": "S2.2",
+        "name": "Draw Forth the Thread",
+        "text": "Can't be clashed. Heals him on hits, gains {pulsation-ally} and inflicts {bleed}; spends 5 {pulsation-ally} Count to reuse a coin.",
+        "unlock": "Used on its own after the ally with {thread-tether} uses a Lust skill on an enemy (once per turn).",
+        "how": "When the ally with {thread-tether|his Thread} uses a Lust skill on an enemy, he follows up with [S2.2], which heals him and makes his skills deal more damage."
+      },
+      {
+        "label": "S3",
+        "name": "A Radiant Tangle of Thread",
+        "text": "Gives himself and the ally with {thread-tether} {offense-level-up}, and the ally {attack-power-up}, {stitched} and (if Le Rouge) {damage-up}; then turns up to 15 {pulsation-ally} into their {charge} Count. Inflicts {bleed}.",
+        "how": [
+          "His skills also help the ally with {thread-tether|his Thread}: [S1] heals them, [S2] gives {charge} Count, and [S3] gives Offense Level and Attack Power Up and turns {pulsation-ally|~} into their Charge.",
+          "With {@haute-couture-the-crimson-god-of-le-rouge-sinclair|Crimson God Sinclair} on the field, Sinclair gets +3 Defense Level and recovers from his first Stagger."
+        ]
+      },
+      {
+        "label": "D",
+        "name": "Where the Thread Entwines",
+        "text": "Blocks damage with an unbreakable coin. Gains {stitched} and {pulsation-ally}, and gives allies with Lust skills {charge} Count. Can target an ally to use S1.2 on them."
+      }
+    ]
   }
 ]
