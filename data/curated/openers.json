@@ -836,5 +836,15 @@
     "id": "haute-couture-le-rouge-b2f-skein-nest-gregor",
     "opener": false,
     "note": "D gives Stitched, Pulsation and Charge on every use, and its Thread cycles rather than resetting, so turn 1 has nothing special"
+  },
+  {
+    "id": "heishou-pack-si-branch-adept-meursault",
+    "opener": false,
+    "note": "D gives Poise and Serpent Arm on every use, so it's in the defense note instead"
+  },
+  {
+    "id": "night-drifter-of-the-drunken-palm-sinclair",
+    "opener": false,
+    "note": "D discards for Swig and gives Haste on every use, so it's in the defense note instead"
   }
 ]

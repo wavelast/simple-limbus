@@ -198,5 +198,13 @@
   {
     "id": "haute-couture-le-rouge-b2f-skein-nest-gregor",
     "note": "[D] gives him {pulsation-ally|~} and {stitched|~} (healing when hurt), and allies with Lust skills {charge} Count. Aimed at an ally, it uses [S1.2] on them instead."
+  },
+  {
+    "id": "heishou-pack-si-branch-adept-meursault",
+    "note": "[D] gives {poise} right away and {serpent-arm|~} next turn."
+  },
+  {
+    "id": "night-drifter-of-the-drunken-palm-sinclair",
+    "note": "[D] in his leftmost slot still builds {swig-ally|~} by discarding. Dodging gives {haste} next turn, and it heals SP while {blade-art-of-unrestrained-ripples|his damage boost} is active."
   }
 ]

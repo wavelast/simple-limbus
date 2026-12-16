@@ -3055,5 +3055,39 @@
         "text": "The lowest-HP ally gains {stitched} each turn."
       }
     ]
+  },
+  {
+    "id": "heishou-pack-si-branch-adept-meursault",
+    "passives": [
+      {
+        "name": "Past the Penumbra, a Fang Slithers into View [暗林出牙]",
+        "text": "{exalted-command} from {@the-lord-of-hongyuan-hong-lu|Lord Hong Lu} gives Hong Lu's base skills +2 Final Power, and {damage-up} to allies Hong Lu commands or who swap in. Swapping in grants 3 {serpent-arm} and {poise} Count."
+      },
+      {
+        "name": "Heishou Mutation [Si] / Si Branch Adept",
+        "text": "Gains {headserpent-s-shadowskulk} when any ally lowers {deathrite-venom}, plus up to 3 each turn from {poise} Count. Deals up to +15% damage with {serpent-arm}, and +5% against {deathrite-venom}."
+      },
+      {
+        "name": "To Fell Your Enemies, Slay Their King [擒賊擒王]",
+        "text": "At combat start, the first-deployed ally gains 2 {poise} Count."
+      }
+    ]
+  },
+  {
+    "id": "night-drifter-of-the-drunken-palm-sinclair",
+    "passives": [
+      {
+        "name": "The unsieved dregs of old, cloudy wine will settle… and the clear, crisp waters shall spring forth.",
+        "text": "At turn start, spends 8 {swig-ally} to gain {mental-awakening-drunken-haze}. Swapping in grants 4 {swig-ally}; with {@the-lord-of-hongyuan-hong-lu|Lord Hong Lu}, it also triggers an unopposed [S3], as for a Heishou Pack identity."
+      },
+      {
+        "name": "Teachings of the Drunken Palm",
+        "text": "At combat start, gives {blade-art-of-unrestrained-ripples} to himself and some of the first-deployed allies (more with higher Resonance), and inflicts {ruinpour} on all enemies."
+      },
+      {
+        "name": "Plastered Training",
+        "text": "The first-deployed ally's base attacks that inflict {rupture} deal more damage the more HP the ally is missing (max +20%)."
+      }
+    ]
   }
 ]

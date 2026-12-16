@@ -5736,5 +5736,79 @@
         "text": "Blocks damage with an unbreakable coin. Gains {stitched} and {pulsation-ally}, and gives allies with Lust skills {charge} Count. Can target an ally to use S1.2 on them."
       }
     ]
+  },
+  {
+    "id": "heishou-pack-si-branch-adept-meursault",
+    "skills": [
+      {
+        "label": "S1",
+        "name": "Serpent Summons [巳募]",
+        "text": "Inflicts {rupture}, {snake-venom-ally} and {clash-power-down}. Gains {poise} Count and gives some to 2 other Si Branch allies. Stronger with {serpent-arm}, more {poise} and target {rupture}.",
+        "how": "[S3] and [D] grant {serpent-arm|~} for a few turns: Poise each turn and stronger attacks."
+      },
+      {
+        "label": "S2",
+        "name": "Snake Fang",
+        "text": "Inflicts {rupture} and {deathrite-venom}; gains {poise} Count and {serpent-arm}. At 30+ {poise}, spends 10 to reuse a coin. Stronger with {serpent-arm}, more {poise} and target {rupture}."
+      },
+      {
+        "label": "S3",
+        "name": "Garroting Serpentcoil [絶巳絞殺]",
+        "text": "Gains {poise} and 3 {serpent-arm}; inflicts {rupture} and {snake-venom-ally}. Lowers {deathrite-venom}, then reapplies it if it ran out. Stronger with more {poise} and target {rupture}."
+      },
+      {
+        "label": "S3.2",
+        "name": "Headserpent's Mortal Flurry [伯巳絕命巳亂]",
+        "text": "Unbreakable coins hit random targets, inflicting {rupture} and {snake-venom-ally} and lowering {deathrite-venom}. Gains {poise} and 3 {serpent-arm}; spends 15 {headserpent-s-shadowskulk}.",
+        "how": "Build {headserpent-s-shadowskulk|~} by having the team land critical hits on enemies with {deathrite-venom|~} (from [S2] and [S3]), and end turns with 3+ Poise Count for a little more."
+      },
+      {
+        "label": "D",
+        "name": "Reversal Kick [反蹴]",
+        "text": "Blocks damage and can clash with an unbreakable coin. Gains {poise} right away and 3 {serpent-arm} next turn. Stronger at 10+ {poise}."
+      }
+    ]
+  },
+  {
+    "id": "night-drifter-of-the-drunken-palm-sinclair",
+    "skills": [
+      {
+        "label": "S1",
+        "name": "Frontal Swirl [前旋斬]",
+        "text": "Inflicts {rupture} Count and gains {poise}; stronger when 2+ Speed faster. Uses {discard} on the other skill in its slot; discarded from the leftmost slot, grants 3 {swig-ally}.",
+        "how": "His skills and [D] {discard} the other skill in their slot. In his leftmost slot, that builds {swig-ally|~} (Poise, Haste and healing each turn): most from [S3], least from [S1]."
+      },
+      {
+        "label": "S2",
+        "name": "Drunklaim [取]",
+        "text": "Inflicts {rupture} and gains {poise}; reuses a coin at 4+ {swig-ally}. Clashes better when faster. Uses {discard} like S1; discarded from the leftmost slot, grants 4 {swig-ally} and {haste}."
+      },
+      {
+        "label": "S3",
+        "name": "True Decapitation Deathblow [眞鎭終斬]",
+        "text": "Inflicts {rupture} Count; hits much harder with more {poise}. Coins can't break with {blade-art-of-unrestrained-ripples}. Uses {discard} like S1; discarded from the leftmost slot, grants 6 {swig-ally} and 2 {power-up}."
+      },
+      {
+        "label": "S3.2",
+        "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]",
+        "text": "One heavy unbreakable coin inflicts {rupture}. Spends {haste}, {blade-art-of-unrestrained-ripples} and {mental-awakening-drunken-haze} for more damage. Gains {unrestrained-ripples} once per fight.",
+        "how": [
+          "[S3.2] and [S3.3] hit the main target much harder when there are fewer than 3 targets, and [S3.2] also spends {haste} for more damage.",
+          "With 2+ Gluttony Resonance, he gives himself and some allies {blade-art-of-unrestrained-ripples|a damage boost} and makes {ruinpour|all enemies take more damage} from {rupture} and from Rupture and Poise teammates."
+        ]
+      },
+      {
+        "label": "S3.3",
+        "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
+        "text": "Unbreakable coins inflict {rupture} and {fragile}; the last hits the main target much harder. He can't drop below 10 HP while using it. Gains {poise} and {haste}.",
+        "unlock": "Replaces [S3] at turn start while he has {mental-awakening-drunken-haze} and {unrestrained-ripples} (from his first [S3.2]), so once per fight.",
+        "how": "Starting a turn at 8+ {swig-ally|~} spends 8 for {mental-awakening-drunken-haze|~}, which upgrades his next [S3]: to [S3.2] the first time, [S3.3] the second, and [S3.2] from then on."
+      },
+      {
+        "label": "D",
+        "name": "Drunken Shadowwalking [醉影步]",
+        "text": "Dodges hits, gaining {haste} next turn. Uses {discard} on the other skill in its slot. Spends {blade-art-of-unrestrained-ripples} to heal SP, or for {slash-power-up} at full SP."
+      }
+    ]
   }
 ]
